@@ -1,0 +1,17 @@
+{
+  "name": "dubcraft-dev",
+  "private": true,
+  "description": "Outils de développement de DubCraft (l'application elle-même est dans app/)",
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/ffmpeg.mjs && electron app",
+    "build:mac": "node scripts/build.mjs mac",
+    "build:win": "node scripts/build.mjs win",
+    "build": "node scripts/build.mjs mac win"
+  },
+  "devDependencies": {
+    "@electron/packager": "^18.3.6",
+    "electron": "33.4.11",
+    "ffmpeg-static": "5.2.0"
+  }
+}

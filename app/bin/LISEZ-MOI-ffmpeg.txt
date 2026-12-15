@@ -1,0 +1,4 @@
+ffmpeg 6.0 (build statique du projet ffmpeg-static, https://github.com/eugeneware/ffmpeg-static)
+Utilisé par DubCraft pour créer des copies de lecture des vidéos que le lecteur ne sait pas décoder
+(MJPEG, AVI, MXF, ProRes, DNxHD…). Logiciel libre sous licence GNU GPL v3 : https://ffmpeg.org/legal.html
+Sources : https://ffmpeg.org/download.html

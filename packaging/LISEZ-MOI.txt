@@ -1,0 +1,13 @@
+DubCraft {{VERSION}} - Bande rythmo & detection
+(anciennement Rythmo Simple)
+Conception : Mathias-Yacine El Yazami El Hassani
+
+MAC (Apple Silicon) : dossier Mac. Ouvrez Terminal, tapez "sh " (avec l espace), glissez Installer-Mac.command dans la fenetre, Entree.
+
+PC (Windows 64 bits) : dossier Windows > DubCraft-win32-x64 > DubCraft.exe (pas d installation). Si Windows bloque : Informations complementaires > Executer quand meme.
+
+Vos projets, reglages et raccourcis de Rythmo Simple sont repris automatiquement. Les projets restent des fichiers .rythmo.json.
+Raccourcis : voir "Raccourcis DubCraft.pdf".
+
+English: see README.txt
+Langue / Language : Reglages > Langue.

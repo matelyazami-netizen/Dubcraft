@@ -1,0 +1,12 @@
+Composants tiers utilisés pour la détection des voix
+=====================================================
+
+Silero VAD (silero_vad.onnx)
+  https://github.com/snakers4/silero-vad — Licence MIT
+  Copyright (c) 2020-present Silero Team
+
+ONNX Runtime Web 1.20.1 (ort.wasm.min.js, ort-wasm-simd-threaded.*)
+  https://github.com/microsoft/onnxruntime — Licence MIT
+  Copyright (c) Microsoft Corporation
+
+Texte complet des licences MIT : voir les fichiers LICENSE-silero.txt et LICENSE-onnxruntime.txt.

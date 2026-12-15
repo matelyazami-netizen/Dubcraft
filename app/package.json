@@ -1,0 +1,9 @@
+{
+  "name": "dubcraft",
+  "productName": "DubCraft",
+  "version": "1.62.0",
+  "description": "DubCraft — bande rythmo & détection pour le doublage",
+  "main": "main.js",
+  "author": "Mathias-Yacine El Yazami El Hassani",
+  "license": "MIT"
+}
